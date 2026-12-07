@@ -2,7 +2,7 @@
 
 UI Test Automation untuk website [Automation Exercise](https://www.automationexercise.com/) menggunakan **Python**, **Pytest**, **Playwright**, dan **Allure** dengan arsitektur **Page Object Model (POM)**.
 
-Mencakup seluruh **26 Test Case** dari `https://www.automationexercise.com/test_cases`, termasuk fitur **close ads** menggunakan locator `#dismiss-button-element`.
+Mencakup seluruh **27 Test Case** dari `https://www.automationexercise.com/test_cases`, termasuk fitur **close ads** menggunakan locator `#dismiss-button-element`.
 
 ## Struktur Folder
 
