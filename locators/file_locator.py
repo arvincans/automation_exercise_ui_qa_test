@@ -1,0 +1,151 @@
+class locator:
+    # --- Ads & Heavy Load ---
+    close_ads_button = "#dismiss-button-element"
+    heavy_load_text = "This website is under heavy load"
+
+    # --- Header / Navigation ---
+    nav_home = "header a[href='/']"
+    nav_products = "header a[href='/products']"
+    nav_cart = "header a[href='/view_cart']"
+    nav_signup_login = "header a[href='/login']"
+    nav_logout = "header a[href='/logout']"
+    nav_delete_account = "header a[href='/delete_account']"
+    nav_test_cases = "header a[href='/test_cases']"
+    nav_contact_us = "header a[href='/contact_us']"
+    logged_in_as = "header a:has-text('Logged in as')"
+
+    # --- Home Page ---
+    home_slider = "#slider-carousel"
+    home_hero_text = "Full-Fledged practice website for Automation Engineers"
+    categories_sidebar = ".left-sidebar .panel-group.category-products"
+    category_women = "a[href='#Women']"
+    category_men = "a[href='#Men']"
+    category_women_dress = "#Women a[href='/category_products/1']"
+    category_women_tops = "#Women a[href='/category_products/2']"
+    category_men_tshirts = "#Men a[href='/category_products/3']"
+    category_men_jeans = "#Men a[href='/category_products/6']"
+    recommended_items_section = ".recommended_items"
+    recommended_items_heading = ".recommended_items h2.title"
+    recommended_add_to_cart = ".recommended_items .item.active a.add-to-cart"
+    scroll_up_arrow = "#scrollUp"
+
+    # --- Subscription (Footer) ---
+    footer = "#footer"
+    subscription_heading = "#footer h2"
+    subscription_email_input = "#susbscribe_email"
+    subscription_submit_button = "#subscribe"
+    subscription_success_alert = "#success-subscribe .alert-success"
+
+    # --- Login & Signup Page (/login) ---
+    new_user_signup_heading = ".signup-form h2"
+    signup_name_input = "input[data-qa='signup-name']"
+    signup_email_input = "input[data-qa='signup-email']"
+    signup_button = "button[data-qa='signup-button']"
+    signup_error_message = ".signup-form p"
+
+    login_heading = ".login-form h2"
+    login_email_input = "input[data-qa='login-email']"
+    login_password_input = "input[data-qa='login-password']"
+    login_button = "button[data-qa='login-button']"
+    login_error_message = ".login-form p"
+
+    # --- Account Registration Form (/signup) ---
+    enter_account_info_heading = "b:has-text('Enter Account Information')"
+    title_mr_radio = "#id_gender1"
+    title_mrs_radio = "#id_gender2"
+    register_name_input = "input[data-qa='name']"
+    register_password_input = "input[data-qa='password']"
+    register_days_select = "select[data-qa='days']"
+    register_months_select = "select[data-qa='months']"
+    register_years_select = "select[data-qa='years']"
+    newsletter_checkbox = "#newsletter"
+    special_offers_checkbox = "#optin"
+    first_name_input = "input[data-qa='first_name']"
+    last_name_input = "input[data-qa='last_name']"
+    company_input = "input[data-qa='company']"
+    address1_input = "input[data-qa='address']"
+    address2_input = "input[data-qa='address2']"
+    country_select = "select[data-qa='country']"
+    state_input = "input[data-qa='state']"
+    city_input = "input[data-qa='city']"
+    zipcode_input = "input[data-qa='zipcode']"
+    mobile_number_input = "input[data-qa='mobile_number']"
+    create_account_button = "button[data-qa='create-account']"
+
+    # --- Account Created / Deleted ---
+    account_created_heading = "h2[data-qa='account-created']"
+    account_deleted_heading = "h2[data-qa='account-deleted']"
+    continue_button = "a[data-qa='continue-button']"
+
+    # --- Contact Us Page (/contact_us) ---
+    get_in_touch_heading = ".contact-form h2.title"
+    contact_name_input = "input[data-qa='name']"
+    contact_email_input = "input[data-qa='email']"
+    contact_subject_input = "input[data-qa='subject']"
+    contact_message_textarea = "textarea[data-qa='message']"
+    contact_upload_file_input = "input[name='upload_file']"
+    contact_submit_button = "input[data-qa='submit-button']"
+    contact_success_alert = ".status.alert.alert-success"
+    contact_home_button = "#form-section a.btn-success"
+
+    # --- Test Cases Page (/test_cases) ---
+    test_cases_heading = "h2.title b"
+
+    # --- Products Page (/products) ---
+    products_page_heading = ".features_items h2.title"
+    products_list = ".features_items .product-image-wrapper"
+    search_product_input = "#search_product"
+    search_product_button = "#submit_search"
+    product_card_add_to_cart = ".productinfo a.add-to-cart"
+    product_overlay_add_to_cart = ".product-overlay a.add-to-cart"
+    view_product_links = ".choose a[href^='/product_details/']"
+    brands_sidebar = ".brands_products"
+    brands_links = ".brands-name ul li a"
+
+    # --- Cart Modal (after Add to Cart) ---
+    cart_modal = "#cartModal"
+    modal_continue_shopping_button = "#cartModal button.close-modal"
+    modal_view_cart_link = "#cartModal a[href='/view_cart']"
+
+    # --- Product Detail Page (/product_details/<id>) ---
+    product_info = ".product-information"
+    product_detail_name = ".product-information h2"
+    product_detail_category = ".product-information p:has-text('Category:')"
+    product_detail_price = ".product-information span span"
+    product_detail_availability = ".product-information p:has-text('Availability:')"
+    product_detail_condition = ".product-information p:has-text('Condition:')"
+    product_detail_brand = ".product-information p:has-text('Brand:')"
+    product_quantity_input = "#quantity"
+    product_detail_add_to_cart = "button.cart"
+    review_heading = "a[href='#reviews']"
+    review_name_input = "#name"
+    review_email_input = "#email"
+    review_textarea = "#review"
+    review_submit_button = "#button-review"
+    review_success_alert = "#review-section .alert-success"
+
+    # --- Cart Page (/view_cart) ---
+    cart_table = "#cart_info_table"
+    cart_rows = "#cart_info_table tbody tr"
+    cart_product_price = ".cart_price p"
+    cart_product_quantity = ".cart_quantity button"
+    cart_product_total = ".cart_total .cart_total_price"
+    cart_delete_button = ".cart_quantity_delete"
+    empty_cart_message = "#empty_cart"
+    proceed_to_checkout_button = "a.check_out"
+    checkout_modal_register_login = "#checkoutModal a[href='/login']"
+
+    # --- Checkout & Payment Pages (/checkout, /payment, /payment_done) ---
+    delivery_address_box = "#address_delivery"
+    billing_address_box = "#address_invoice"
+    order_comment_textarea = "textarea[name='message']"
+    place_order_button = "a[href='/payment']"
+    payment_name_input = "input[data-qa='name-on-card']"
+    payment_card_number_input = "input[data-qa='card-number']"
+    payment_cvc_input = "input[data-qa='cvc']"
+    payment_expiry_month_input = "input[data-qa='expiry-month']"
+    payment_expiry_year_input = "input[data-qa='expiry-year']"
+    pay_and_confirm_button = "button[data-qa='pay-button']"
+    order_placed_heading = "h2[data-qa='order-placed']"
+    order_placed_message = "#form p"
+    download_invoice_button = "a.check_out[href^='/download_invoice/']"
